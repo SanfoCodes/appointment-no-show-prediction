@@ -1,0 +1,14 @@
+feature,drop_in_auc
+Age,0.0476
+Days between booking and appointment,0.0283
+Share of earlier appointments missed,0.0082
+SMS reminder sent,0.0054
+Patient's appointments on the same day,0.0042
+Alcoholism,0.0032
+Earlier appointments in the data,0.0029
+Earlier no-shows,0.0027
+Hour of day the booking was made,0.0017
+Hypertension,0.0009
+Diabetes,0.0005
+Day of the week of the appointment,0.0002
+Disability,-0.0

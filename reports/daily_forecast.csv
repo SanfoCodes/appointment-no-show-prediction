@@ -1,0 +1,7 @@
+day,appointments,expected_no_shows,actual_no_shows,error_pct
+Jun 01,2937,823.7,742,11.0
+Jun 02,2844,803.6,752,6.9
+Jun 03,2679,754.2,726,3.9
+Jun 06,3073,906.4,830,9.2
+Jun 07,2871,827.3,753,9.9
+Jun 08,2942,825.7,706,17.0

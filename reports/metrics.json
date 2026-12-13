@@ -1,0 +1,165 @@
+{
+  "data": {
+    "appointments": 110521,
+    "patients": 62298,
+    "no_show_rate": 0.2019,
+    "first_day": "2016-04-29",
+    "last_day": "2016-06-08",
+    "clinic_days": 27,
+    "same_day_share": 0.3489,
+    "no_show_rate_same_day": 0.0465,
+    "no_show_rate_booked_ahead": 0.2852
+  },
+  "sms": {
+    "no_show_rate_no_sms_overall": 0.1771,
+    "no_show_rate_sms_overall": 0.2826,
+    "share_sent_sms_when_lead_under_3_days": 0.0,
+    "share_sent_sms_when_lead_3_days_or_more": 0.5237,
+    "no_show_rate_no_sms_lead_3_plus": 0.3299,
+    "no_show_rate_sms_lead_3_plus": 0.2826
+  },
+  "scope": {
+    "all_appointments": {
+      "train": 84071,
+      "test": 26450,
+      "test_no_show_rate": 0.1846,
+      "roc_auc": 0.7351,
+      "roc_auc_of_one_rule_booked_ahead": 0.6642
+    },
+    "booked_ahead": {
+      "train": 54613,
+      "test": 17346,
+      "test_no_show_rate": 0.2599,
+      "roc_auc": 0.6044
+    }
+  },
+  "split": {
+    "train": {
+      "appointments": 54613,
+      "no_show_rate": 0.2932
+    },
+    "test": {
+      "appointments": 17346,
+      "no_show_rate": 0.2599,
+      "no_shows": 4509
+    }
+  },
+  "validation": {
+    "appointments": 10671,
+    "logistic_regression": {
+      "roc_auc": 0.606,
+      "pr_auc": 0.3706,
+      "brier": 0.1966,
+      "mean_predicted": 0.3073,
+      "actual_rate": 0.2801
+    },
+    "gradient_boosting": {
+      "roc_auc": 0.6116,
+      "pr_auc": 0.3666,
+      "brier": 0.1979,
+      "mean_predicted": 0.3237,
+      "actual_rate": 0.2801
+    }
+  },
+  "test": {
+    "logistic_regression": {
+      "roc_auc": 0.5987,
+      "pr_auc": 0.3349,
+      "brier": 0.1888,
+      "mean_predicted": 0.2836,
+      "actual_rate": 0.2599
+    },
+    "gradient_boosting": {
+      "roc_auc": 0.6044,
+      "pr_auc": 0.3403,
+      "brier": 0.1883,
+      "mean_predicted": 0.2849,
+      "actual_rate": 0.2599
+    }
+  },
+  "call_list": {
+    "model": [
+      {
+        "share_called": 0.1,
+        "patients_called": 1735,
+        "no_shows_reached": 689,
+        "no_show_rate_among_called": 0.3971,
+        "share_of_no_shows_reached": 0.1528,
+        "lift_over_random": 1.53
+      },
+      {
+        "share_called": 0.2,
+        "patients_called": 3469,
+        "no_shows_reached": 1269,
+        "no_show_rate_among_called": 0.3658,
+        "share_of_no_shows_reached": 0.2814,
+        "lift_over_random": 1.41
+      },
+      {
+        "share_called": 0.3,
+        "patients_called": 5204,
+        "no_shows_reached": 1806,
+        "no_show_rate_among_called": 0.347,
+        "share_of_no_shows_reached": 0.4005,
+        "lift_over_random": 1.34
+      }
+    ],
+    "rule_longest_wait_first": [
+      {
+        "share_called": 0.1,
+        "patients_called": 1735,
+        "no_shows_reached": 549,
+        "no_show_rate_among_called": 0.3164,
+        "share_of_no_shows_reached": 0.1218,
+        "lift_over_random": 1.22
+      },
+      {
+        "share_called": 0.2,
+        "patients_called": 3469,
+        "no_shows_reached": 1043,
+        "no_show_rate_among_called": 0.3007,
+        "share_of_no_shows_reached": 0.2313,
+        "lift_over_random": 1.16
+      },
+      {
+        "share_called": 0.3,
+        "patients_called": 5204,
+        "no_shows_reached": 1532,
+        "no_show_rate_among_called": 0.2944,
+        "share_of_no_shows_reached": 0.3398,
+        "lift_over_random": 1.13
+      }
+    ],
+    "rule_missed_before_first": [
+      {
+        "share_called": 0.1,
+        "patients_called": 1735,
+        "no_shows_reached": 591,
+        "no_show_rate_among_called": 0.3406,
+        "share_of_no_shows_reached": 0.1311,
+        "lift_over_random": 1.31
+      },
+      {
+        "share_called": 0.2,
+        "patients_called": 3469,
+        "no_shows_reached": 1096,
+        "no_show_rate_among_called": 0.3159,
+        "share_of_no_shows_reached": 0.2431,
+        "lift_over_random": 1.22
+      },
+      {
+        "share_called": 0.3,
+        "patients_called": 5204,
+        "no_shows_reached": 1504,
+        "no_show_rate_among_called": 0.289,
+        "share_of_no_shows_reached": 0.3336,
+        "lift_over_random": 1.11
+      }
+    ]
+  },
+  "daily_forecast": {
+    "expected_total": 4941.0,
+    "actual_total": 4509,
+    "largest_daily_error_pct": 17.0
+  }
+}
